@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Tema utama aplikasi: background cream, aksen walet & gold -->
+    <style name="Theme.DataWaster" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/walet</item>
+        <item name="colorPrimaryDark">@color/walet_dark</item>
+        <item name="colorAccent">@color/gold</item>
+        <item name="colorSecondary">@color/gold</item>
+        <item name="android:windowBackground">@color/cream</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:statusBarColor">@color/walet_dark</item>
+        <item name="android:navigationBarColor">@color/cream_dark</item>
+    </style>
+
+    <!-- Tema splash screen dengan animasi logo -->
+    <style name="Theme.DataWaster.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/cream</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher</item>
+        <item name="windowSplashScreenAnimationDuration">900</item>
+        <item name="postSplashScreenTheme">@style/Theme.DataWaster</item>
+    </style>
+
+</resources>

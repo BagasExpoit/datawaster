@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DataWaster</string>
+    <string name="tagline">Boros data, kaya wawasan</string>
+
+    <string name="menu_pengaturan">Pengaturan</string>
+    <string name="tema_aplikasi">Tema Aplikasi</string>
+    <string name="tema_terang">Terang</string>
+    <string name="tema_gelap">Gelap</string>
+    <string name="tema_sistem">Ikuti Sistem</string>
+    <string name="animasi_pembuka">Animasi Saat Membuka Aplikasi</string>
+
+    <string name="kontak_pengembang">Kontak Pengembang</string>
+    <string name="nama_pengembang">Nama Pengembang</string>
+    <string name="email_pengembang">lianadwitasari466@gmail.com</string>
+    <string name="github_pengembang">github.com/datawaster-dev</string>
+    <string name="kirim_pesan">Kirim Pesan</string>
+
+    <string name="sosial_media">Sosial Media</string>
+    <string name="url_github">https://github.com/datawaster-dev</string>
+    <string name="url_facebook">https://facebook.com/willydevops1</string>
+    <string name="url_telegram">https://t.me/bagas_ocarius</string>
+    <string name="url_instagram">https://www.instagram.com/bagas_samuji74?igsh=bmlscWxqN2pmZnJx</string>
+
+    <string name="menu_utama">Menu Utama</string>
+    <string name="buka_pengaturan">Buka Pengaturan</string>
+    <string name="buka_kontak">Hubungi Pengembang</string>
+</resources>

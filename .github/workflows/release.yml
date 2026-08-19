@@ -1,0 +1,51 @@
+name: Build and Release DataWaster
+
+# Workflow ini berjalan otomatis setiap kali tag baru dengan format v* dibuat
+# (contoh: v1.0.0), lalu membangun APK dan mengunggahnya sebagai GitHub Release.
+on:
+  push:
+    tags:
+      - "v*"
+
+jobs:
+  build-and-release:
+    name: Build APK & Publish Release
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout kode sumber
+        uses: actions/checkout@v4
+
+      - name: Setup JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: "temurin"
+          java-version: "17"
+
+      - name: Berikan izin eksekusi gradlew
+        run: chmod +x gradlew
+
+      - name: Build APK Release
+        run: ./gradlew assembleRelease --stacktrace
+
+      - name: Tentukan nama output APK
+        id: apk
+        run: |
+          APK_PATH=$(find app/build/outputs/apk/release -name "*.apk" | head -n 1)
+          echo "path=$APK_PATH" >> "$GITHUB_OUTPUT"
+          echo "name=DataWaster-${{ github.ref_name }}.apk" >> "$GITHUB_OUTPUT"
+
+      - name: Ganti nama APK sesuai tag
+        run: cp "${{ steps.apk.outputs.path }}" "${{ steps.apk.outputs.name }}"
+
+      - name: Buat GitHub Release & unggah APK
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ github.ref_name }}
+          name: "DataWaster ${{ github.ref_name }}"
+          body: |
+            Rilis otomatis aplikasi DataWaster untuk tag ${{ github.ref_name }}.
+            APK dibangun otomatis melalui GitHub Actions dari commit ${{ github.sha }}.
+          files: ${{ steps.apk.outputs.name }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

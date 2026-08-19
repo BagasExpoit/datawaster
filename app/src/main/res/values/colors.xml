@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Palet warna utama: Cream, Walet (swallow grey-blue), Gold -->
+    <color name="cream">#F5EFE0</color>
+    <color name="cream_dark">#EAE0C8</color>
+    <color name="walet">#6E7C7C</color>
+    <color name="walet_dark">#4F5C5C</color>
+    <color name="gold">#D4AF37</color>
+    <color name="gold_light">#E8CD6D</color>
+    <color name="gold_dark">#A9822A</color>
+
+    <color name="text_primary">#3A3226</color>
+    <color name="text_secondary">#6E7C7C</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Tema gelap (opsional, toggle tema) -->
+    <color name="dark_bg">#2B2B24</color>
+    <color name="dark_surface">#3A3931</color>
